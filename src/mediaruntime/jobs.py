@@ -285,12 +285,17 @@ class JobsClient:
         inputs: Sequence[Mapping[str, Any]] | None = None,
         outputs: Sequence[Mapping[str, Any] | OutputAlias] | None = None,
         webhook_url: str | None = None,
+        deliver_webhook: bool | None = None,
         metadata: Mapping[str, Any] | None = None,
         moderation: Mapping[str, Any] | None = None,
         watermark: Mapping[str, Any] | None = None,
         recipe: str | None = None,
         idempotency_key: str | None = None,
     ) -> Job:
+        if deliver_webhook is not None and not isinstance(deliver_webhook, bool):
+            raise ValidationError(
+                "deliver_webhook must be a boolean", status=400, field="deliver_webhook"
+            )
         if (source is None) == (inputs is None):
             raise ValidationError(
                 "Provide exactly one of source or inputs",
@@ -376,6 +381,7 @@ class JobsClient:
             body["inputs"] = resolved_inputs
         for name, value in {
             "webhook_url": webhook_url,
+            "deliver_webhook": deliver_webhook,
             "metadata": dict(metadata) if metadata is not None else None,
             "moderation": dict(moderation) if moderation is not None else None,
             "watermark": dict(watermark) if watermark is not None else None,

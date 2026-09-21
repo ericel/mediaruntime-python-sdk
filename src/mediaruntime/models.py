@@ -108,6 +108,12 @@ class JobDetails:
     recipe: RecipeAcknowledgement | None
     raw: dict[str, Any]
 
+    @property
+    def deliver_webhook(self) -> bool | None:
+        """None for an older gateway that does not expose per-job delivery policy."""
+        value = self.raw.get("deliver_webhook")
+        return value if isinstance(value, bool) else None
+
 
 @dataclass(frozen=True, slots=True)
 class RecipeAcknowledgement:

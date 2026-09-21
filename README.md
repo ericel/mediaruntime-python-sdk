@@ -2,6 +2,8 @@
 
 Official synchronous Python client for the MediaRuntime asynchronous media API.
 
+Version `1.5.0` adds per-job webhook opt-out for [local development](docs/LOCAL_DEVELOPMENT.md) with hosted, billable processing. Existing webhook delivery remains the default.
+
 Version `1.4.0` adds [assisted clipping](docs/clipping.md): retrieve editable plans
 and render reviewed ranges with reusable source-timed captions.
 
@@ -483,3 +485,5 @@ attempted after a process restart, queue redelivery, or from another machine.
 
 See [the software design document](docs/PYTHON_SDK_SDD.md) for boundaries, retry safety,
 security behavior, compatibility, and release gates.
+
+See [Local development with real processing](docs/LOCAL_DEVELOPMENT.md) for local-file uploads, polling, and per-job webhook opt-out.
