@@ -194,6 +194,7 @@ class Transport:
         bearer_token: str | None = None,
         retry: RetryMode = "safe",
         operation: str = "request",
+        response_type: Literal["json", "bytes"] = "json",
     ) -> Any:
         # Call sites choose retry safety explicitly; mutation is never inferred from HTTP method.
         request_headers = {
@@ -259,6 +260,8 @@ class Transport:
                 attempt += 1
                 continue
             if response.is_success:
+                if response_type == "bytes":
+                    return response.content
                 if response.status_code == 204 or not response.content:
                     return None
                 try:

@@ -1,0 +1,3586 @@
+[
+  {
+    "name": "valid JPEG with full decode",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": true,
+    "reason": null,
+    "invalid": false
+  },
+  {
+    "name": "valid png",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "png",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "png"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": true,
+    "reason": null,
+    "invalid": false
+  },
+  {
+    "name": "valid webp",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "webp",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "webp"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": true,
+    "reason": null,
+    "invalid": false
+  },
+  {
+    "name": "valid wav",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "wav",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "wav"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": true,
+    "reason": null,
+    "invalid": false
+  },
+  {
+    "name": "valid mp4",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "mp4",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "mp4"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": true,
+    "reason": null,
+    "invalid": false
+  },
+  {
+    "name": "partial malware coverage never accepted",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "incomplete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus_partial",
+            "complete": false,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "malware_evidence_missing",
+    "invalid": false
+  },
+  {
+    "name": "precise image diagnostic preserved",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "malformed",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [
+          {
+            "code": "png_chunk_crc_mismatch",
+            "check": "structure",
+            "chunk": "IHDR",
+            "byte_offset": 8,
+            "message": "PNG image header failed CRC-32 verification"
+          }
+        ],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "png_chunk_crc_mismatch",
+    "invalid": false
+  },
+  {
+    "name": "negative finding threat_detected",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [
+          {
+            "code": "threat_detected",
+            "check": "archive",
+            "entry_index": 0
+          }
+        ],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "threat_detected",
+    "invalid": false
+  },
+  {
+    "name": "negative finding archive_crc_mismatch",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [
+          {
+            "code": "archive_crc_mismatch",
+            "check": "archive",
+            "entry_index": 0
+          }
+        ],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "archive_crc_mismatch",
+    "invalid": false
+  },
+  {
+    "name": "negative finding archive_decompression_failed",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [
+          {
+            "code": "archive_decompression_failed",
+            "check": "archive",
+            "entry_index": 0
+          }
+        ],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "archive_decompression_failed",
+    "invalid": false
+  },
+  {
+    "name": "negative finding archive_structure_invalid",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [
+          {
+            "code": "archive_structure_invalid",
+            "check": "archive",
+            "entry_index": 0
+          }
+        ],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "archive_structure_invalid",
+    "invalid": false
+  },
+  {
+    "name": "ambiguous identity",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": true
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "ambiguous_or_missing_identification",
+    "invalid": false
+  },
+  {
+    "name": "missing scanner",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": null,
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "malware_evidence_missing",
+    "invalid": false
+  },
+  {
+    "name": "unknown version",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "2",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": null,
+    "invalid": true
+  },
+  {
+    "name": "string boolean",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": "true",
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": null,
+    "invalid": true
+  },
+  {
+    "name": "pending",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "pending",
+      "report": null
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": null,
+    "invalid": false
+  },
+  {
+    "name": "truncated findings",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": true,
+        "archive": null,
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "findings_incomplete",
+    "invalid": false
+  },
+  {
+    "name": "complete ZIP deep inspection",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "zip",
+          "detected_mime": "application/zip",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": true,
+            "status": "completed",
+            "result": "inspected",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": {
+          "entries_total": 1,
+          "entries_inspected": 1,
+          "entries_attempted": 1,
+          "entries_fully_inspected": 1,
+          "expanded_bytes": 42,
+          "entries_complete": true,
+          "entries_truncated": false,
+          "entries": [
+            {
+              "index": 0,
+              "depth": 0,
+              "name": "image.jpeg",
+              "compressed_bytes": 42,
+              "expanded_bytes": 42,
+              "detected_format": "jpeg",
+              "encrypted": false,
+              "checks": {
+                "identification": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "identified",
+                  "coverage": "signature",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "malware": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "no_threat_detected",
+                  "coverage": "antivirus",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "structure": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "valid",
+                  "coverage": "image_verify",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "deep_validation": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "valid",
+                  "coverage": "full_decode",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "archive": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "sanitization": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                }
+              }
+            }
+          ]
+        },
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "zip"
+      ],
+      "archiveEntryFormats": [
+        "png",
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": true,
+    "reason": null,
+    "invalid": false
+  },
+  {
+    "name": "corrupt ZIP archive_crc_mismatch",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "incomplete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "zip",
+          "detected_mime": "application/zip",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus_partial",
+            "complete": false,
+            "reason": "short_circuit"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "malformed",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "not_validated",
+            "coverage": "zip_entries",
+            "complete": false,
+            "reason": "short_circuit"
+          },
+          "archive": {
+            "requested": true,
+            "status": "completed",
+            "result": "inspected",
+            "coverage": "zip_entries",
+            "complete": false,
+            "reason": "observed"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [
+          {
+            "code": "archive_crc_mismatch",
+            "check": "archive",
+            "entry_index": 0
+          }
+        ],
+        "findings_truncated": false,
+        "archive": {
+          "entries_total": 1,
+          "entries_inspected": 1,
+          "entries_attempted": 1,
+          "entries_fully_inspected": 0,
+          "expanded_bytes": 42,
+          "entries_complete": false,
+          "entries_truncated": false,
+          "entries": [
+            {
+              "index": 0,
+              "depth": 0,
+              "name": "image.jpeg",
+              "compressed_bytes": 42,
+              "expanded_bytes": 42,
+              "detected_format": "unknown",
+              "encrypted": false,
+              "checks": {
+                "identification": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "malware": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "structure": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "deep_validation": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "archive": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "sanitization": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                }
+              }
+            }
+          ]
+        },
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "zip"
+      ],
+      "archiveEntryFormats": [
+        "png",
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "archive_crc_mismatch",
+    "invalid": false
+  },
+  {
+    "name": "corrupt ZIP archive_decompression_failed",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "incomplete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "zip",
+          "detected_mime": "application/zip",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus_partial",
+            "complete": false,
+            "reason": "short_circuit"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "malformed",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "not_validated",
+            "coverage": "zip_entries",
+            "complete": false,
+            "reason": "short_circuit"
+          },
+          "archive": {
+            "requested": true,
+            "status": "completed",
+            "result": "inspected",
+            "coverage": "zip_entries",
+            "complete": false,
+            "reason": "observed"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [
+          {
+            "code": "archive_decompression_failed",
+            "check": "archive",
+            "entry_index": 0
+          }
+        ],
+        "findings_truncated": false,
+        "archive": {
+          "entries_total": 1,
+          "entries_inspected": 1,
+          "entries_attempted": 1,
+          "entries_fully_inspected": 0,
+          "expanded_bytes": 42,
+          "entries_complete": false,
+          "entries_truncated": false,
+          "entries": [
+            {
+              "index": 0,
+              "depth": 0,
+              "name": "image.jpeg",
+              "compressed_bytes": 42,
+              "expanded_bytes": 42,
+              "detected_format": "unknown",
+              "encrypted": false,
+              "checks": {
+                "identification": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "malware": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "structure": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "deep_validation": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "archive": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "sanitization": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                }
+              }
+            }
+          ]
+        },
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "zip"
+      ],
+      "archiveEntryFormats": [
+        "png",
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "archive_decompression_failed",
+    "invalid": false
+  },
+  {
+    "name": "inconsistent partial entry AV",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "zip",
+          "detected_mime": "application/zip",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": true,
+            "status": "completed",
+            "result": "inspected",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": {
+          "entries_total": 1,
+          "entries_inspected": 1,
+          "entries_attempted": 1,
+          "entries_fully_inspected": 1,
+          "expanded_bytes": 42,
+          "entries_complete": true,
+          "entries_truncated": false,
+          "entries": [
+            {
+              "index": 0,
+              "depth": 0,
+              "name": "image.jpeg",
+              "compressed_bytes": 42,
+              "expanded_bytes": 42,
+              "detected_format": "jpeg",
+              "encrypted": false,
+              "checks": {
+                "identification": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "identified",
+                  "coverage": "signature",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "malware": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "no_threat_detected",
+                  "coverage": "antivirus_partial",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "structure": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "valid",
+                  "coverage": "image_verify",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "deep_validation": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "valid",
+                  "coverage": "full_decode",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "archive": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "sanitization": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                }
+              }
+            }
+          ]
+        },
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "zip"
+      ],
+      "archiveEntryFormats": [
+        "png",
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "archive_entry_evidence_missing",
+    "invalid": false
+  },
+  {
+    "name": "truncated entries",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "zip",
+          "detected_mime": "application/zip",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": true,
+            "status": "completed",
+            "result": "inspected",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": {
+          "entries_total": 1,
+          "entries_inspected": 1,
+          "entries_attempted": 1,
+          "entries_fully_inspected": 1,
+          "expanded_bytes": 42,
+          "entries_complete": true,
+          "entries_truncated": true,
+          "entries": [
+            {
+              "index": 0,
+              "depth": 0,
+              "name": "image.jpeg",
+              "compressed_bytes": 42,
+              "expanded_bytes": 42,
+              "detected_format": "jpeg",
+              "encrypted": false,
+              "checks": {
+                "identification": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "identified",
+                  "coverage": "signature",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "malware": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "no_threat_detected",
+                  "coverage": "antivirus",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "structure": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "valid",
+                  "coverage": "image_verify",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "deep_validation": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "valid",
+                  "coverage": "full_decode",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "archive": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "sanitization": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                }
+              }
+            }
+          ]
+        },
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "zip"
+      ],
+      "archiveEntryFormats": [
+        "png",
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "archive_entry_coverage_incomplete",
+    "invalid": false
+  },
+  {
+    "name": "entry metadata is not deep decode",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "zip",
+          "detected_mime": "application/zip",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": true,
+            "status": "completed",
+            "result": "inspected",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": {
+          "entries_total": 1,
+          "entries_inspected": 1,
+          "entries_attempted": 1,
+          "entries_fully_inspected": 1,
+          "expanded_bytes": 42,
+          "entries_complete": true,
+          "entries_truncated": false,
+          "entries": [
+            {
+              "index": 0,
+              "depth": 0,
+              "name": "image.jpeg",
+              "compressed_bytes": 42,
+              "expanded_bytes": 42,
+              "detected_format": "jpeg",
+              "encrypted": false,
+              "checks": {
+                "identification": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "identified",
+                  "coverage": "signature",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "malware": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "no_threat_detected",
+                  "coverage": "antivirus",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "structure": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "valid",
+                  "coverage": "image_verify",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "deep_validation": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "valid",
+                  "coverage": "metadata",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "archive": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "sanitization": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                }
+              }
+            }
+          ]
+        },
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "zip"
+      ],
+      "archiveEntryFormats": [
+        "png",
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "archive_entry_evidence_missing",
+    "invalid": false
+  },
+  {
+    "name": "entry format denied",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "zip",
+          "detected_mime": "application/zip",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": true,
+            "status": "completed",
+            "result": "inspected",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": {
+          "entries_total": 1,
+          "entries_inspected": 1,
+          "entries_attempted": 1,
+          "entries_fully_inspected": 1,
+          "expanded_bytes": 42,
+          "entries_complete": true,
+          "entries_truncated": false,
+          "entries": [
+            {
+              "index": 0,
+              "depth": 0,
+              "name": "image.jpeg",
+              "compressed_bytes": 42,
+              "expanded_bytes": 42,
+              "detected_format": "pdf",
+              "encrypted": false,
+              "checks": {
+                "identification": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "identified",
+                  "coverage": "signature",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "malware": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "no_threat_detected",
+                  "coverage": "antivirus",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "structure": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "valid",
+                  "coverage": "image_verify",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "deep_validation": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "valid",
+                  "coverage": "full_decode",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "archive": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "sanitization": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                }
+              }
+            }
+          ]
+        },
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "zip"
+      ],
+      "archiveEntryFormats": [
+        "png",
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "archive_entry_format_not_allowed",
+    "invalid": false
+  },
+  {
+    "name": "valid ZIP framing with malformed JPEG",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": null
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "zip",
+          "detected_mime": "application/zip",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "malformed",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": true,
+            "status": "completed",
+            "result": "inspected",
+            "coverage": "zip_entries",
+            "complete": true,
+            "reason": "observed"
+          },
+          "sanitization": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          }
+        },
+        "findings": [
+          {
+            "code": "jpeg_segment_truncated",
+            "check": "structure",
+            "entry_index": 0,
+            "marker": "FFC0"
+          }
+        ],
+        "findings_truncated": false,
+        "archive": {
+          "entries_total": 1,
+          "entries_inspected": 1,
+          "entries_attempted": 1,
+          "entries_fully_inspected": 1,
+          "expanded_bytes": 42,
+          "entries_complete": true,
+          "entries_truncated": false,
+          "entries": [
+            {
+              "index": 0,
+              "depth": 0,
+              "name": "image.jpeg",
+              "compressed_bytes": 42,
+              "expanded_bytes": 42,
+              "detected_format": "jpeg",
+              "encrypted": false,
+              "checks": {
+                "identification": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "identified",
+                  "coverage": "signature",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "malware": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "no_threat_detected",
+                  "coverage": "antivirus",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "structure": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "malformed",
+                  "coverage": "image_verify",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "deep_validation": {
+                  "requested": true,
+                  "status": "completed",
+                  "result": "valid",
+                  "coverage": "full_decode",
+                  "complete": true,
+                  "reason": "observed"
+                },
+                "archive": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                },
+                "sanitization": {
+                  "requested": false,
+                  "status": "not_run",
+                  "result": null,
+                  "coverage": "none",
+                  "complete": false,
+                  "reason": "not_requested"
+                }
+              }
+            }
+          ]
+        },
+        "sanitization": null
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "zip"
+      ],
+      "archiveEntryFormats": [
+        "png",
+        "jpg"
+      ],
+      "requireDeepValidation": true
+    },
+    "accepted": false,
+    "reason": "jpeg_segment_truncated",
+    "invalid": false
+  },
+  {
+    "name": "derivative bytes 4194305",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": "jpeg"
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": true,
+            "status": "completed",
+            "result": "reencoded",
+            "coverage": "image_reencode",
+            "complete": true,
+            "reason": "observed"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": {
+          "recipe": "image_reencode_v1",
+          "format": "jpeg",
+          "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "size_bytes": 4194305,
+          "metadata_removed": true,
+          "reinspection_completed": true
+        }
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpeg"
+      ],
+      "requireSanitizedDerivative": true
+    },
+    "accepted": true,
+    "reason": null,
+    "invalid": false
+  },
+  {
+    "name": "derivative bytes 16777216",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": "jpeg"
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": true,
+            "status": "completed",
+            "result": "reencoded",
+            "coverage": "image_reencode",
+            "complete": true,
+            "reason": "observed"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": {
+          "recipe": "image_reencode_v1",
+          "format": "jpeg",
+          "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "size_bytes": 16777216,
+          "metadata_removed": true,
+          "reinspection_completed": true
+        }
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpeg"
+      ],
+      "requireSanitizedDerivative": true
+    },
+    "accepted": true,
+    "reason": null,
+    "invalid": false
+  },
+  {
+    "name": "derivative bytes 16777217",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": "jpeg"
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": true,
+            "status": "completed",
+            "result": "reencoded",
+            "coverage": "image_reencode",
+            "complete": true,
+            "reason": "observed"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": {
+          "recipe": "image_reencode_v1",
+          "format": "jpeg",
+          "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "size_bytes": 16777217,
+          "metadata_removed": true,
+          "reinspection_completed": true
+        }
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpeg"
+      ],
+      "requireSanitizedDerivative": true
+    },
+    "accepted": false,
+    "reason": null,
+    "invalid": true
+  },
+  {
+    "name": "derivative bytes 0",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": "jpeg"
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": true,
+            "status": "completed",
+            "result": "reencoded",
+            "coverage": "image_reencode",
+            "complete": true,
+            "reason": "observed"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": {
+          "recipe": "image_reencode_v1",
+          "format": "jpeg",
+          "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "size_bytes": 0,
+          "metadata_removed": true,
+          "reinspection_completed": true
+        }
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpeg"
+      ],
+      "requireSanitizedDerivative": true
+    },
+    "accepted": false,
+    "reason": null,
+    "invalid": true
+  },
+  {
+    "name": "derivative source mismatch",
+    "response": {
+      "job_id": "job_fixture",
+      "status": "available",
+      "report": {
+        "report_version": "1",
+        "inspection_status": "complete",
+        "profile": {
+          "id": "file_inspection_v1",
+          "version": "1",
+          "tier": "premium",
+          "deep_validation": true,
+          "sanitization": "jpeg"
+        },
+        "attempt_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "started_at": 1,
+        "completed_at": 2,
+        "file": {
+          "size_bytes": 5990791,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "detected_format": "jpeg",
+          "detected_mime": "image/jpeg",
+          "ambiguous": false
+        },
+        "scanner": {
+          "engine": "ClamAV",
+          "version": "1.4.3",
+          "database_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "database_version": 1,
+          "database_built_at": 1,
+          "max_file_bytes": 536870912,
+          "max_scan_bytes": 536870912
+        },
+        "checks": {
+          "identification": {
+            "requested": true,
+            "status": "completed",
+            "result": "identified",
+            "coverage": "signature",
+            "complete": true,
+            "reason": "observed"
+          },
+          "malware": {
+            "requested": true,
+            "status": "completed",
+            "result": "no_threat_detected",
+            "coverage": "antivirus",
+            "complete": true,
+            "reason": "observed"
+          },
+          "structure": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "image_verify",
+            "complete": true,
+            "reason": "observed"
+          },
+          "deep_validation": {
+            "requested": true,
+            "status": "completed",
+            "result": "valid",
+            "coverage": "full_decode",
+            "complete": true,
+            "reason": "observed"
+          },
+          "archive": {
+            "requested": false,
+            "status": "not_run",
+            "result": null,
+            "coverage": "none",
+            "complete": false,
+            "reason": "not_requested"
+          },
+          "sanitization": {
+            "requested": true,
+            "status": "completed",
+            "result": "reencoded",
+            "coverage": "image_reencode",
+            "complete": true,
+            "reason": "observed"
+          }
+        },
+        "findings": [],
+        "findings_truncated": false,
+        "archive": null,
+        "sanitization": {
+          "recipe": "image_reencode_v1",
+          "format": "jpeg",
+          "source_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "size_bytes": 16777216,
+          "metadata_removed": true,
+          "reinspection_completed": true
+        }
+      }
+    },
+    "policy": {
+      "allowedFormats": [
+        "jpeg"
+      ],
+      "requireSanitizedDerivative": true
+    },
+    "accepted": false,
+    "reason": "sanitized_derivative_missing",
+    "invalid": false
+  }
+]

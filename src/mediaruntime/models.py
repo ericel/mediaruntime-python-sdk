@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any, Literal, TypedDict
 
 PrivacyDetector = Literal["face", "license_plate", "text"]
@@ -109,6 +109,21 @@ class JobDetails:
     raw: dict[str, Any]
 
     @property
+    def inspection_quote(self) -> dict[str, Any] | None:
+        value = self.raw.get("inspection_quote")
+        return value if isinstance(value, dict) else None
+
+    @property
+    def inspection_billing(self) -> dict[str, Any] | None:
+        value = self.raw.get("inspection_billing")
+        return value if isinstance(value, dict) else None
+
+    @property
+    def security(self) -> dict[str, Any] | None:
+        value = self.raw.get("security")
+        return value if isinstance(value, dict) else None
+
+    @property
     def deliver_webhook(self) -> bool | None:
         """None for an older gateway that does not expose per-job delivery policy."""
         value = self.raw.get("deliver_webhook")
@@ -199,6 +214,8 @@ class RetryWebhookResult:
 
 @dataclass(frozen=True, slots=True)
 class UploadTarget:
+    scan_required: bool = field(default=False, kw_only=True)
+    max_bytes: int | None = field(default=None, kw_only=True)
     upload_url: str
     file_uri: str
     upload_headers: dict[str, str]

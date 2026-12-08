@@ -7,7 +7,7 @@ import time
 from collections.abc import Mapping, Sequence
 from pathlib import Path
 from typing import Any, Literal, NoReturn, cast
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 from uuid import uuid4
 
 from ._utils import bool_or_none, int_or_none, object_dict, string_list, string_or_none
@@ -24,6 +24,14 @@ from .models import (
     ModerationResult,
     RecipeAcknowledgement,
     RetryWebhookResult,
+)
+from .security import (
+    InspectionQuote,
+    SecurityDerivative,
+    SecurityReportResult,
+    parse_inspection_quote,
+    parse_security_report,
+    serialize_security,
 )
 from .transport import Transport
 from .uploads import Source, UploadsClient
@@ -290,8 +298,26 @@ class JobsClient:
         moderation: Mapping[str, Any] | None = None,
         watermark: Mapping[str, Any] | None = None,
         recipe: str | None = None,
+        security: Mapping[str, Any] | None = None,
         idempotency_key: str | None = None,
     ) -> Job:
+        security_body = serialize_security(security) if security is not None else None
+        inspecting = security_body is not None and security_body.get("enabled") is True
+        if security_body is not None and (
+            recipe is not None
+            or (
+                inspecting
+                and (
+                    inputs is not None
+                    or moderation is not None
+                    or watermark is not None
+                    or bool(outputs) != (security_body.get("mode") == "enforce")
+                )
+            )
+        ):
+            raise ValidationError(
+                "Invalid inspection/processing combination", status=400, field="security"
+            )
         if deliver_webhook is not None and not isinstance(deliver_webhook, bool):
             raise ValidationError(
                 "deliver_webhook must be a boolean", status=400, field="deliver_webhook"
@@ -328,9 +354,9 @@ class JobsClient:
                 field="outputs",
             )
         analysis_only = moderation is not None and moderation.get("enabled") is True
-        if normalized_recipe is None and not outputs and not analysis_only:
+        if normalized_recipe is None and not outputs and not analysis_only and not inspecting:
             raise ValidationError(
-                "Provide at least one output, or enable moderation for an analysis-only job",
+                "Provide outputs, or enable moderation or file inspection for an analysis-only job",
                 status=400,
                 field="outputs",
             )
@@ -347,15 +373,27 @@ class JobsClient:
 
         serialized_outputs: list[dict[str, Any] | str] = []
         for item in outputs or []:
-            serialized_outputs.append(item if isinstance(item, str) else dict(item))
+            if isinstance(item, str):
+                serialized_outputs.append(item)
+                continue
+            output: dict[str, Any] = dict(item)
+            audiogram = output.get("audiogram")
+            if isinstance(audiogram, Mapping) and not inspecting:
+                # Audiogram artwork and captions are processed too, so they need clearance.
+                cleared = dict(audiogram)
+                for key in ("artwork_source", "captions_source"):
+                    if isinstance(cleared.get(key), (str, Path)):
+                        cleared[key] = self._uploads.resolve_source(cleared[key])
+                output["audiogram"] = cleared
+            serialized_outputs.append(output)
         body: dict[str, Any] = {}
         if normalized_recipe is not None:
             body["recipe"] = normalized_recipe
         else:
             body["outputs"] = serialized_outputs
         if source is not None:
-            # Local paths upload transparently; public, signed, and gs:// sources pass through.
-            body["source"] = self._uploads.resolve_source(source)
+            # Local paths upload transparently; remote sources are scanned when required.
+            body["source"] = self._uploads.resolve_source(source, security_inspection=inspecting)
         else:
             resolved_inputs: list[dict[str, Any]] = []
             for item in inputs or []:
@@ -380,6 +418,7 @@ class JobsClient:
                 resolved_inputs.append(resolved)
             body["inputs"] = resolved_inputs
         for name, value in {
+            "security": security_body,
             "webhook_url": webhook_url,
             "deliver_webhook": deliver_webhook,
             "metadata": dict(metadata) if metadata is not None else None,
@@ -469,6 +508,60 @@ class JobsClient:
                 raise JobWaitTimeoutError(timeout, last_job)
             time.sleep(min(remaining, delay * random.uniform(0.85, 1.15)))
             delay = min(max_delay, max(0.001, delay * 1.5))
+
+    def estimate_security(self, options: Mapping[str, Any]) -> InspectionQuote:
+        return parse_inspection_quote(
+            self._transport.request(
+                "POST", "/security/estimate", body=serialize_security(options), retry="safe"
+            )
+        )
+
+    def get_security_report(self, job_id: str) -> SecurityReportResult:
+        return parse_security_report(
+            self._transport.request("GET", f"/jobs/{_job_id(job_id)}/security-report", retry="safe")
+        )
+
+    def get_security_bundle(self, job_id: str) -> bytes:
+        """Download the evidence ZIP, never the original input; retained for seven days."""
+        return cast(
+            bytes,
+            self._transport.request(
+                "GET",
+                f"/jobs/{_job_id(job_id)}/security-bundle",
+                headers={"Accept": "application/zip"},
+                response_type="bytes",
+                retry="safe",
+            ),
+        )
+
+    def cancel_security_inspection(self, job_id: str) -> None:
+        self._transport.request("POST", f"/jobs/{_job_id(job_id)}/security-cancel", retry="safe")
+
+    def get_security_derivative(self, job_id: str) -> SecurityDerivative:
+        data = object_dict(
+            self._transport.request(
+                "GET", f"/jobs/{_job_id(job_id)}/security-derivative", retry="safe"
+            )
+        )
+        url, expires = data.get("download_url"), data.get("expires_in_seconds")
+        try:
+            parsed = urlparse(url) if isinstance(url, str) else None
+            if (
+                parsed is None
+                or parsed.scheme != "https"
+                or not parsed.hostname
+                or parsed.username
+                or parsed.password
+                or type(expires) is not int
+                or not 1 <= expires <= 300
+            ):
+                raise ValueError("Invalid derivative link")
+            _ = parsed.port  # Reject invalid port syntax without exposing the signed URL.
+        except ValueError as error:
+            raise ValidationError(
+                "Invalid derivative response", status=502, field="security"
+            ) from error
+        return SecurityDerivative(str(url), int(expires))
 
     def get_moderation(self, job_id: str) -> ModerationResult:
         return _moderation(

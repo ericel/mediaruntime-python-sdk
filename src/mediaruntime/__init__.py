@@ -60,12 +60,30 @@ from .models import (
     WebhookEvent,
 )
 from .recipes import RecipesClient
+from .security import (
+    FileReportDecision,
+    InspectionCheck,
+    InspectionQuote,
+    SecurityDerivative,
+    SecurityOptions,
+    SecurityReport,
+    SecurityReportResult,
+    evaluate_file_report,
+)
 from .sticker_collections import StickerCollectionsClient
 from .stickers import StickerCollectionRuntimeClient, StickersClient
 from .uploads import UploadsClient
 from .webhooks import WebhooksClient
 
 __all__ = [
+    "FileReportDecision",
+    "InspectionCheck",
+    "InspectionQuote",
+    "SecurityDerivative",
+    "SecurityOptions",
+    "SecurityReport",
+    "SecurityReportResult",
+    "evaluate_file_report",
     "AuthenticationError",
     "Capabilities",
     "ClipAnalysisOptions",

@@ -2,6 +2,11 @@
 
 Official synchronous Python client for the MediaRuntime asynchronous media API.
 
+Version `1.6.0` submits only malware-scanned sources for accounts that require upload
+scanning (local files, HTTP(S) URLs, older uploads and audiogram assets are cleared
+before a job is created) and adds paid file-inspection support. See the
+[changelog](CHANGELOG.md).
+
 Version `1.5.0` adds per-job webhook opt-out for [local development](docs/LOCAL_DEVELOPMENT.md) with hosted, billable processing. Existing webhook delivery remains the default.
 
 Version `1.4.0` adds [assisted clipping](docs/clipping.md): retrieve editable plans
@@ -462,6 +467,19 @@ print(event.id, event.job_id, event.status)
 framework adapters without making those frameworks package dependencies. Persist and
 deduplicate `event.id` in your own datastore before acknowledging a delivery.
 
+## Upload malware scanning
+
+Accounts that require scanning process only files that passed the MediaRuntime
+malware scanner. `jobs.create` handles this: local files are uploaded to private
+quarantine, HTTP(S) URLs and older `gs://` uploads are imported, and the SDK waits
+until each source is cleared before submitting. A file that is not cleared raises
+`ValidationError` with code `upload_blocked`; it is never processed.
+
+```python
+source = media.uploads.admit_source("https://cdn.example.com/input.mp4")
+# source is an immutable scanned copy, e.g. gs://…/scanned/acc_…/…
+```
+
 ## Error handling
 
 Every gateway response carries `X-Request-Id`. API exceptions expose the same correlation
@@ -487,3 +505,9 @@ See [the software design document](docs/PYTHON_SDK_SDD.md) for boundaries, retry
 security behavior, compatibility, and release gates.
 
 See [Local development with real processing](docs/LOCAL_DEVELOPMENT.md) for local-file uploads, polling, and per-job webhook opt-out.
+
+## File inspection
+
+Inspect uploads, apply backend format policies, and download evidence ZIPs using
+Standard/Premium inspection. See [the file-inspection guide](docs/SECURITY_INSPECTION.md)
+for quoting, private uploads, partial coverage, re-encoding and seven-day retention.

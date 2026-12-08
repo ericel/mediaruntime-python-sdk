@@ -2,6 +2,24 @@
 
 All notable changes to this project are documented here.
 
+## 1.6.0 — 2026-12-08
+
+- Support mandatory upload malware scanning. When `/v1/uploads/policy` reports
+  `scan_required`, `jobs.create` submits only cleared sources: local files upload to
+  private quarantine and wait for the scan, HTTP(S) and older owned `gs://` inputs are
+  imported with `uploads.import_source`, quarantine URIs are awaited, and audiogram
+  artwork/captions receive the same treatment. Blocked files raise `ValidationError`
+  with code `upload_blocked`; no pending or blocked file is ever submitted. New:
+  `uploads.scan_required`, `uploads.admit_source`, `uploads.import_source`,
+  `uploads.wait_for_scan`.
+- Add paid file-inspection quotes, private uploads, job submission, cancellation,
+  report parsing, signed derivative links and authenticated evidence ZIP downloads.
+- Add typed inspection results and fail-closed backend format/coverage policies,
+  including archive-entry validation and derivative lineage checks.
+- Expose inspection quote/billing snapshots separately from transformation billing.
+- Document coverage, JPEG/MPF re-encoding and seven-day retention; synchronize the
+  gateway contract and add shared Node/Python policy regression fixtures.
+
 ## 1.5.0 — 2026-09-21
 
 - Add per-job webhook opt-out with unchanged default delivery, billing, and retention.
